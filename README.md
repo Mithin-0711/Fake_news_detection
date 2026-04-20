@@ -29,4 +29,3 @@ The application processes user-input news text using Natural Language Processing
 
 ---
 
-## 📂 Project Structure
